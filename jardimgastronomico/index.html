@@ -1,0 +1,2298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jardim Gastronômico Garibaldi</title>
+<meta name="description" content="Pátio gastronômico a céu aberto no Centro Histórico de Garibaldi, na Serra Gaúcha. Sete restaurantes em contêineres, mesas ao ar livre, música ao vivo de sexta a domingo, entrada franca e espaço pet-friendly.">
+<meta name="theme-color" content="#643238">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,200..900;1,7..72,200..900&family=Inter:opsz,wght@14..32,300..700&display=swap">
+
+
+<link rel="icon" type="image/png" href="assets/simbolo.png">
+<link rel="preload" as="image" imagesrcset="assets/fotos/fundo-principal-1280.jpg 1280w, assets/fotos/fundo-principal.jpg 2048w" imagesizes="100vw" fetchpriority="high">
+<!-- Oso Variable (Adobe Fonts), a tipografia do brandbook: crie um Web Project com a família e cole o link aqui, ex.:
+<link rel="stylesheet" href="https://use.typekit.net/SEU_ID.css">
+Sem o kit, os títulos usam a Literata (Google Fonts), a opção gratuita mais próxima da Oso Serif. -->
+
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          // Paleta do brandbook (maio/2023) + tons derivados para fundos e filetes
+          creme: '#FFF0E2',
+          areia: '#FBE6D1',
+          linho: '#EFD5BC',
+          borda: '#E4C4A4',
+          salvia: { DEFAULT: '#666B52', claro: '#595E47', nevoa: '#D9D7C4', profundo: '#55593F' },
+          folha: { DEFAULT: '#373B3B', mata: '#3A2A2C', noite: '#211719' },
+          terracota: { DEFAULT: '#BE523C', claro: '#D2A070', poeira: '#E8B8A6' },
+          vinho: '#643238',
+          ambar: '#FDBE59',
+          caramelo: '#D2A070',
+          tinta: { DEFAULT: '#2F3131', corpo: '#4F4A45', suave: '#6F645B' },
+          lampada: '#FDBE59',
+        },
+        fontFamily: {
+          display: ['"oso-serif-variable"', '"oso-serif"', '"Oso Serif VF"', '"Oso Serif"', 'Literata', 'Georgia', 'serif'],
+          sans: ['Inter', 'system-ui', '-apple-system', '"Segoe UI"', 'Roboto', 'sans-serif'],
+        },
+        letterSpacing: { selo: '0.32em', rotulo: '0.18em' },
+        maxWidth: { texto: '62ch' },
+      },
+    },
+  };
+</script>
+
+<style>
+  :root { color-scheme: light; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body { background: #FFF0E2; color: #4F4A45; font-family: Inter, system-ui, sans-serif; margin: 0; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+  ::selection { background: #FDBE59; color: #2F3131; }
+  :focus-visible { outline: 2px solid #55593F; outline-offset: 3px; border-radius: 2px; }
+  .on-dark :focus-visible, .on-dark:focus-visible { outline-color: #FDBE59; }
+  section[id] { scroll-margin-top: 72px; }
+  .tnum { font-variant-numeric: lining-nums tabular-nums; }
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
+
+  /* textura de papel sobre os fundos claros */
+  .papel { position: relative; isolation: isolate; }
+  .papel::before {
+    content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .55;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .35  0 0 0 0 .31  0 0 0 0 .22  0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  }
+
+
+  /* pattern oficial do brandbook: máscara recolorível (cor e tamanho via variáveis) */
+  :root { --pattern: url("data:image/png;base64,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"); }
+  /* O pattern é recortado por um degradê ("--esfuma"): as folhas se dissolvem no fundo, sem bordas retas. */
+  .pattern {
+    position: absolute; z-index: -1; pointer-events: none; background-color: var(--cor-pattern, #666B52);
+    -webkit-mask-image: var(--pattern), var(--esfuma, linear-gradient(#000, #000)); mask-image: var(--pattern), var(--esfuma, linear-gradient(#000, #000));
+    -webkit-mask-size: var(--tam-pattern, 150px), 100% 100%; mask-size: var(--tam-pattern, 150px), 100% 100%;
+    -webkit-mask-repeat: repeat, no-repeat; mask-repeat: repeat, no-repeat;
+    -webkit-mask-composite: source-in; mask-composite: intersect;
+    transform: rotate(var(--giro, 0deg));
+  }
+
+  /* eixos SOFT/WONK: sem efeito na Oso/Literata, mantidos por compatibilidade */
+  .fr-suave { font-variation-settings: "SOFT" 100, "WONK" 1; }
+  .fr-meio { font-variation-settings: "SOFT" 50, "WONK" 0; }
+
+
+  /* gambiarra: lâmpadas que acendem ao entardecer */
+  .lampada .brilho { opacity: 0; transition: opacity .5s ease; }
+  .lampada .vidro { fill: #6E5A55; transition: fill .4s ease; }
+  .acesa .lampada .vidro { fill: #FFE7B8; transition-delay: var(--d); }
+  .acesa .lampada .brilho { opacity: 1; animation: liga .9s var(--d) both, respira var(--r) ease-in-out calc(var(--d) + 1.2s) infinite alternate; }
+  @keyframes liga { 0% { opacity: 0; } 18% { opacity: .9; } 26% { opacity: .15; } 40% { opacity: 1; } 52% { opacity: .55; } 100% { opacity: 1; } }
+  @keyframes respira { from { opacity: 1; } to { opacity: .72; } }
+  .lampada { transform-box: view-box; transition: transform .6s cubic-bezier(.3,1.6,.5,1); }
+  .lampada:hover { transform: rotate(9deg); }
+  @keyframes cintila { 0%,100% { opacity: .2; } 50% { opacity: .85; } }
+  .estrela { animation: cintila var(--t) ease-in-out var(--d) infinite; }
+
+
+  @keyframes entra { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  .entra { animation: entra .45s cubic-bezier(.2,.7,.3,1) both; }
+  @keyframes pulso { 0% { box-shadow: 0 0 0 0 rgba(102,107,82,.55); } 100% { box-shadow: 0 0 0 9px rgba(102,107,82,0); } }
+  .pulso { animation: pulso 2s ease-out infinite; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; animation-delay: 0ms !important; transition-duration: .001ms !important; transition-delay: 0ms !important; }
+    .estrela { animation: none !important; opacity: .6; }
+  }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<noscript><p style="padding:24px;font-family:sans-serif">Ative o JavaScript para ver o site do Jardim Gastronômico Garibaldi.</p></noscript>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script>
+
+<script>
+/* Compilado de src/index.dev.html (JSX → JS). Para editar, altere a fonte e recompile. */
+function _extends() { return _extends = Object.assign ? Object.assign.bind() : function (n) { for (var e = 1; e < arguments.length; e++) { var t = arguments[e]; for (var r in t) ({}).hasOwnProperty.call(t, r) && (n[r] = t[r]); } return n; }, _extends.apply(null, arguments); }
+const {
+  useState,
+  useEffect,
+  useRef,
+  useMemo,
+  useCallback
+} = React;
+
+/* =====================================================================
+   DADOS DA CASA — confira antes de publicar
+   ===================================================================== */
+const CASA = {
+  nome: 'Jardim Gastronômico Garibaldi',
+  rua: 'Rua Buarque de Macedo, 3038',
+  bairro: 'Centro Histórico',
+  cidade: 'Garibaldi – RS',
+  cep: '95720-000',
+  whatsapp: '5554900000000',
+  // TODO: número real do WhatsApp (DDI + DDD + número)
+  instagram: 'jardimgastronomicosg',
+  mapsBusca: 'Jardim Gastronômico, Rua Buarque de Macedo, Garibaldi - RS'
+};
+
+// 0 = domingo … 6 = sábado. Horários em minutos desde 00h (00h de fechamento = 1440).
+const HORARIOS = [{
+  dia: 4,
+  nome: 'Quinta',
+  abre: 18 * 60,
+  fecha: 23 * 60
+}, {
+  dia: 5,
+  nome: 'Sexta',
+  abre: 18 * 60,
+  fecha: 24 * 60
+}, {
+  dia: 6,
+  nome: 'Sábado',
+  abre: 11 * 60 + 30,
+  fecha: 24 * 60
+}, {
+  dia: 0,
+  nome: 'Domingo',
+  abre: 11 * 60 + 30,
+  fecha: 21 * 60
+}];
+
+// Fotos reais do Jardim (Instagram @jardimgastronomicosg), em assets/fotos.
+const FOTOS = {
+  hero: {
+    src: 'assets/fotos/fundo-principal.jpg',
+    srcSet: 'assets/fotos/fundo-principal-1280.jpg 1280w, assets/fotos/fundo-principal.jpg 2048w',
+    alt: 'O pátio do Jardim Gastronômico à noite, cheio de gente nas mesas',
+    foco: '50% 58%'
+  },
+  mesas: {
+    src: 'assets/fotos/mesas-entardecer.jpg',
+    alt: 'Mesas de madeira no pátio do Jardim, com os postes acesos no fim da tarde'
+  },
+  alameda: {
+    src: 'assets/fotos/patio-dia.jpg',
+    alt: 'O pátio do Jardim durante o dia, com palmeiras e os restaurantes ao fundo'
+  },
+  noite: {
+    src: 'assets/fotos/patio-noite.jpg',
+    alt: 'Noite cheia no Jardim, com cordões de luz sobre as escadarias e o pátio'
+  }
+};
+const linkWhats = texto => `https://wa.me/${CASA.whatsapp}?text=${encodeURIComponent(texto)}`;
+const linkMaps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(CASA.mapsBusca)}`;
+const linkInsta = `https://www.instagram.com/${CASA.instagram}/`;
+
+/* =====================================================================
+   UTILITÁRIOS
+   ===================================================================== */
+function semente(seed) {
+  let t = seed >>> 0;
+  return () => {
+    t += 0x6D2B79F5;
+    let r = Math.imul(t ^ t >>> 15, t | 1);
+    r ^= r + Math.imul(r ^ r >>> 7, r | 61);
+    return ((r ^ r >>> 14) >>> 0) / 4294967296;
+  };
+}
+const fmtHora = min => {
+  const h = Math.floor(min / 60) % 24,
+    m = min % 60;
+  return `${String(h).padStart(2, '0')}h${m ? String(m).padStart(2, '0') : ''}`;
+};
+
+// Hora local da Serra, independente do fuso de quem visita.
+function agoraNaSerra() {
+  const partes = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Sao_Paulo',
+    year: 'numeric',
+    month: 'numeric',
+    day: 'numeric',
+    hour: 'numeric',
+    minute: 'numeric',
+    hourCycle: 'h23'
+  }).formatToParts(new Date()).reduce((o, p) => (o[p.type] = p.value, o), {});
+  const data = new Date(+partes.year, +partes.month - 1, +partes.day);
+  return {
+    data,
+    dia: data.getDay(),
+    minutos: +partes.hour % 24 * 60 + +partes.minute
+  };
+}
+function useAgora() {
+  const [agora, setAgora] = useState(agoraNaSerra);
+  useEffect(() => {
+    const id = setInterval(() => setAgora(agoraNaSerra()), 60000);
+    return () => clearInterval(id);
+  }, []);
+  return agora;
+}
+function statusCasa({
+  dia,
+  minutos
+}) {
+  const hoje = HORARIOS.find(h => h.dia === dia);
+  if (hoje && minutos >= hoje.abre && minutos < hoje.fecha) return {
+    aberto: true,
+    texto: `Aberto agora · até ${fmtHora(hoje.fecha)}`
+  };
+  for (let i = 0; i < 7; i++) {
+    const d = (dia + i) % 7;
+    const h = HORARIOS.find(x => x.dia === d);
+    if (!h || i === 0 && minutos >= h.abre) continue;
+    const quando = i === 0 ? 'hoje' : i === 1 ? 'amanhã' : h.nome.toLowerCase();
+    return {
+      aberto: false,
+      texto: `Fechado agora · abre ${quando} às ${fmtHora(h.abre)}`
+    };
+  }
+  return {
+    aberto: false,
+    texto: 'Fechado agora'
+  };
+}
+
+/* =====================================================================
+   MARCA — versões aprovadas do brandbook (maio/2023). Não redesenhar.
+   Principal (selo) · Horizontal · Símbolo · Pattern, em grafite e branco.
+   ===================================================================== */
+
+const MARCA = {
+  principal: {
+    src: 'assets/logo-principal.png',
+    branco: 'assets/logo-principal-branco.png',
+    w: 900,
+    h: 940
+  },
+  horizontal: {
+    src: 'assets/logo-horizontal.png',
+    branco: 'assets/logo-horizontal-branco.png',
+    w: 900,
+    h: 277
+  },
+  simbolo: {
+    src: 'assets/simbolo.png',
+    branco: 'assets/simbolo-branco.png',
+    w: 400,
+    h: 502
+  }
+};
+
+// Tamanhos mínimos do guia (digital): principal 150 px, vertical 100 px, horizontal 132 px de largura.
+function Logo({
+  versao = 'principal',
+  branco = false,
+  decorativo = false,
+  className = ''
+}) {
+  const m = MARCA[versao];
+  return /*#__PURE__*/React.createElement("img", {
+    src: branco ? m.branco : m.src,
+    width: m.w,
+    height: m.h,
+    draggable: "false",
+    className: className,
+    alt: decorativo ? '' : 'Jardim Gastronômico — Garibaldi, RS · Serra Gaúcha',
+    "aria-hidden": decorativo ? true : undefined
+  });
+}
+
+// Pattern oficial de folhas de plátano (máscara recolorível). "esfuma" é um degradê que dissolve
+// as bordas no fundo; "giro" inclina o módulo (o guia permite ângulos, tamanhos e cortes diferentes).
+function Pattern({
+  className = '',
+  cor = '#666B52',
+  tamanho = 150,
+  esfuma,
+  giro = 0,
+  style
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    "aria-hidden": "true",
+    className: `pattern ${className}`,
+    style: {
+      '--cor-pattern': cor,
+      '--tam-pattern': `${tamanho}px`,
+      '--giro': `${giro}deg`,
+      ...(esfuma ? {
+        '--esfuma': esfuma
+      } : {}),
+      ...style
+    }
+  });
+}
+
+/* =====================================================================
+   DIVISAS — as seções se separam por curvas, não por linhas retas
+   ===================================================================== */
+const CURVAS = ['M0 74C190 22 356 96 556 68C764 39 918 104 1124 74C1268 53 1364 86 1440 60', 'M0 58C166 98 352 28 566 56C772 83 944 22 1162 50C1292 67 1372 42 1440 68', 'M0 68C206 104 318 26 570 46C812 65 986 108 1206 76C1324 59 1388 76 1440 64'];
+
+// Preenche o que fica acima da curva (ou abaixo, com "baixo") com a cor da seção vizinha.
+function Divisa({
+  cor,
+  variante = 0,
+  baixo = false,
+  className = ''
+}) {
+  return /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 1440 120",
+    preserveAspectRatio: "none",
+    "aria-hidden": "true",
+    className: `pointer-events-none absolute inset-x-0 h-[52px] w-full sm:h-[84px] ${className}`
+  }, /*#__PURE__*/React.createElement("path", {
+    d: `${CURVAS[variante % CURVAS.length]} L1440 ${baixo ? 120 : 0} L0 ${baixo ? 120 : 0} Z`,
+    fill: cor
+  }));
+}
+
+// Fio curvo para separar seções da mesma cor.
+function Fio({
+  variante = 0,
+  cor = '#E4C4A4',
+  className = ''
+}) {
+  return /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 1440 120",
+    preserveAspectRatio: "none",
+    "aria-hidden": "true",
+    className: `pointer-events-none absolute inset-x-0 h-[46px] w-full ${className}`
+  }, /*#__PURE__*/React.createElement("path", {
+    d: CURVAS[variante % CURVAS.length],
+    fill: "none",
+    stroke: cor,
+    strokeWidth: "1.5",
+    strokeLinecap: "round",
+    vectorEffect: "non-scaling-stroke"
+  }));
+}
+
+/* Ícones de traço */
+const Icone = {
+  whats: p => /*#__PURE__*/React.createElement("svg", _extends({
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.5",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    "aria-hidden": "true"
+  }, p), /*#__PURE__*/React.createElement("path", {
+    d: "M3.6 20.4l1.3-4.1A8.4 8.4 0 1 1 8 19.3z"
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M9 8.6c.2-.5.5-.6.9-.6h.5c.2 0 .4.1.5.4l.7 1.6c.1.2 0 .5-.1.6l-.5.6c.6 1.2 1.6 2.1 2.8 2.7l.6-.6c.2-.2.4-.2.6-.1l1.6.7c.3.1.4.3.4.5v.5c0 .4-.2.7-.6.9-.6.3-1.5.4-2.6-.1a9.5 9.5 0 0 1-4.5-4.4c-.5-1.1-.3-2 .2-2.7z"
+  })),
+  pino: p => /*#__PURE__*/React.createElement("svg", _extends({
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.5",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    "aria-hidden": "true"
+  }, p), /*#__PURE__*/React.createElement("path", {
+    d: "M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "12",
+    cy: "10",
+    r: "2.3"
+  })),
+  insta: p => /*#__PURE__*/React.createElement("svg", _extends({
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.5",
+    "aria-hidden": "true"
+  }, p), /*#__PURE__*/React.createElement("rect", {
+    x: "3.5",
+    y: "3.5",
+    width: "17",
+    height: "17",
+    rx: "5"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "12",
+    cy: "12",
+    r: "3.8"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "17.2",
+    cy: "6.8",
+    r: ".9",
+    fill: "currentColor",
+    stroke: "none"
+  })),
+  seta: p => /*#__PURE__*/React.createElement("svg", _extends({
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.5",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    "aria-hidden": "true"
+  }, p), /*#__PURE__*/React.createElement("path", {
+    d: "M5 12h13M13 6l6 6-6 6"
+  })),
+  pata: p => /*#__PURE__*/React.createElement("svg", _extends({
+    viewBox: "0 0 24 24",
+    fill: "currentColor",
+    "aria-hidden": "true"
+  }, p), /*#__PURE__*/React.createElement("ellipse", {
+    cx: "12",
+    cy: "16",
+    rx: "4.6",
+    ry: "3.8"
+  }), /*#__PURE__*/React.createElement("ellipse", {
+    cx: "6.2",
+    cy: "10.6",
+    rx: "1.9",
+    ry: "2.4"
+  }), /*#__PURE__*/React.createElement("ellipse", {
+    cx: "9.6",
+    cy: "6.8",
+    rx: "1.9",
+    ry: "2.5"
+  }), /*#__PURE__*/React.createElement("ellipse", {
+    cx: "14.4",
+    cy: "6.8",
+    rx: "1.9",
+    ry: "2.5"
+  }), /*#__PURE__*/React.createElement("ellipse", {
+    cx: "17.8",
+    cy: "10.6",
+    rx: "1.9",
+    ry: "2.4"
+  })),
+  taca: p => /*#__PURE__*/React.createElement("svg", _extends({
+    viewBox: "0 0 24 24",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.4",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    "aria-hidden": "true"
+  }, p), /*#__PURE__*/React.createElement("path", {
+    d: "M9.5 2.5h5c0 5-.6 8.6-2.5 9.6-1.9-1-2.5-4.6-2.5-9.6zM12 12.1v8.4M8.8 21h6.4"
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M10.4 6.4h3.2",
+    opacity: ".6"
+  }))
+};
+
+/* =====================================================================
+   NAVEGAÇÃO
+   ===================================================================== */
+const NAV = [{
+  id: 'jardim',
+  rotulo: 'O Jardim'
+}, {
+  id: 'gastronomia',
+  rotulo: 'Gastronomia'
+}, {
+  id: 'programacao',
+  rotulo: 'Programação'
+}, {
+  id: 'como-chegar',
+  rotulo: 'Como Chegar'
+}];
+const movimentoReduzido = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+function irParaId(id) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.scrollIntoView({
+    behavior: movimentoReduzido() ? 'auto' : 'smooth',
+    block: 'start'
+  });
+  try {
+    history.replaceState(null, '', id === 'topo' ? ' ' : `#${id}`);
+  } catch (e) {/* sandbox */}
+}
+const irPara = id => e => {
+  if (e) e.preventDefault();
+  irParaId(id);
+};
+function useRolou() {
+  const [rolou, setRolou] = useState(false);
+  useEffect(() => {
+    const f = () => setRolou(window.scrollY > window.innerHeight * 0.72);
+    f();
+    window.addEventListener('scroll', f, {
+      passive: true
+    });
+    window.addEventListener('resize', f);
+    return () => {
+      window.removeEventListener('scroll', f);
+      window.removeEventListener('resize', f);
+    };
+  }, []);
+  return rolou;
+}
+function useSecaoAtiva() {
+  const [ativa, setAtiva] = useState(null);
+  useEffect(() => {
+    if (!('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && setAtiva(e.target.id)), {
+      rootMargin: '-45% 0px -50% 0px'
+    });
+    document.querySelectorAll('section[id]').forEach(s => io.observe(s));
+    return () => io.disconnect();
+  }, []);
+  return ativa;
+}
+function Sobrelinha({
+  children,
+  claro = false,
+  className = ''
+}) {
+  return /*#__PURE__*/React.createElement("p", {
+    className: `flex items-center gap-3 text-[11.5px] font-semibold uppercase tracking-rotulo ${claro ? 'text-salvia-nevoa' : 'text-salvia-profundo'} ${className}`
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "h-px w-8 bg-current opacity-60",
+    "aria-hidden": "true"
+  }), children);
+}
+function SeloStatus({
+  status,
+  claro = false,
+  className = ''
+}) {
+  return /*#__PURE__*/React.createElement("span", {
+    className: `inline-flex items-center gap-2.5 text-[12.5px] font-medium tnum ${claro ? 'text-creme/90' : 'text-tinta-corpo'} ${className}`,
+    role: "status"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: `h-2 w-2 shrink-0 rounded-full ${status.aberto ? 'bg-salvia pulso' : 'bg-terracota-claro'}`,
+    "aria-hidden": "true"
+  }), status.texto);
+}
+function Cabecalho({
+  solido,
+  ativa,
+  aoAbrir,
+  gavetaAberta
+}) {
+  const tinta = solido ? 'text-tinta' : 'text-creme';
+  const contorno = solido ? 'border-borda hover:border-salvia hover:bg-areia' : 'border-creme/35 hover:border-creme/80 hover:bg-creme/10';
+  return /*#__PURE__*/React.createElement("header", {
+    className: `fixed inset-x-0 top-0 z-50 transition-[background-color,box-shadow] duration-500 ${solido ? 'bg-creme/90 shadow-[0_1px_0_#EFD5BC] backdrop-blur-md' : 'bg-transparent'}`
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto flex h-[68px] max-w-7xl items-center justify-between gap-6 px-5 sm:px-8"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: "#topo",
+    onClick: irPara('topo'),
+    tabIndex: solido ? 0 : -1,
+    "aria-hidden": !solido,
+    className: `flex items-baseline gap-3 transition-opacity duration-500 ${solido ? 'opacity-100' : 'pointer-events-none opacity-0'}`
+  }, /*#__PURE__*/React.createElement(Logo, {
+    versao: "horizontal",
+    className: "h-[42px] w-auto"
+  })), /*#__PURE__*/React.createElement("nav", {
+    "aria-label": "Principal",
+    className: "hidden lg:block"
+  }, /*#__PURE__*/React.createElement("ul", {
+    className: "flex items-center gap-10"
+  }, NAV.map(n => /*#__PURE__*/React.createElement("li", {
+    key: n.id
+  }, /*#__PURE__*/React.createElement("a", {
+    href: `#${n.id}`,
+    onClick: irPara(n.id),
+    "aria-current": ativa === n.id ? 'location' : undefined,
+    className: `group relative inline-block py-2 font-display text-[17px] font-[420] transition-colors ${tinta}`
+  }, n.rotulo, /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    className: `absolute -bottom-0.5 left-0 h-px w-full origin-left bg-current transition-transform duration-300 ${ativa === n.id ? 'scale-x-100' : 'scale-x-0 group-hover:scale-x-100'}`
+  })))))), /*#__PURE__*/React.createElement("div", {
+    className: `flex items-center gap-2 ${tinta}`
+  }, /*#__PURE__*/React.createElement("a", {
+    href: linkMaps,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "aria-label": "Ver localiza\xE7\xE3o no Google Maps",
+    className: `grid h-10 w-10 place-items-center rounded-full border transition-colors ${contorno}`
+  }, /*#__PURE__*/React.createElement(Icone.pino, {
+    className: "h-[18px] w-[18px]"
+  })), /*#__PURE__*/React.createElement("a", {
+    href: linkWhats('Olá! Vim pelo site do Jardim Gastronômico e gostaria de uma informação.'),
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: `hidden h-10 items-center gap-2 rounded-full border pl-3.5 pr-4 text-[12.5px] font-medium transition-colors sm:inline-flex ${contorno}`
+  }, /*#__PURE__*/React.createElement(Icone.whats, {
+    className: "h-[18px] w-[18px]"
+  }), "WhatsApp"), /*#__PURE__*/React.createElement("button", {
+    type: "button",
+    onClick: aoAbrir,
+    "aria-label": "Abrir menu",
+    "aria-expanded": gavetaAberta,
+    "aria-controls": "gaveta",
+    className: `grid h-10 w-10 place-items-center rounded-full border transition-colors lg:hidden ${contorno}`
+  }, /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 24 24",
+    className: "h-5 w-5",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.4",
+    strokeLinecap: "round",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M4 8.5c5-1 11-.6 16 0M7 15.5c4.4-.7 8.8-.5 13 0"
+  }))))));
+}
+function Gaveta({
+  aberta,
+  aoFechar,
+  status
+}) {
+  const ref = useRef(null),
+    fecharRef = useRef(null);
+  useEffect(() => {
+    if (ref.current) ref.current.inert = !aberta;
+    if (!aberta) return;
+    const esc = e => e.key === 'Escape' && aoFechar();
+    document.addEventListener('keydown', esc);
+    document.body.style.overflow = 'hidden';
+    const t = setTimeout(() => fecharRef.current && fecharRef.current.focus(), 250);
+    return () => {
+      document.removeEventListener('keydown', esc);
+      document.body.style.overflow = '';
+      clearTimeout(t);
+    };
+  }, [aberta]);
+  const navegar = id => e => {
+    e.preventDefault();
+    aoFechar();
+    setTimeout(() => irParaId(id), 80);
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    id: "gaveta",
+    ref: ref,
+    className: `fixed inset-0 z-[60] lg:hidden ${aberta ? '' : 'pointer-events-none'}`
+  }, /*#__PURE__*/React.createElement("div", {
+    onClick: aoFechar,
+    className: `absolute inset-0 bg-folha/45 backdrop-blur-[2px] transition-opacity duration-500 ${aberta ? 'opacity-100' : 'opacity-0'}`
+  }), /*#__PURE__*/React.createElement("div", {
+    role: "dialog",
+    "aria-modal": "true",
+    "aria-label": "Menu do site",
+    className: `papel absolute right-0 top-0 flex h-full w-[min(88vw,390px)] flex-col overflow-hidden bg-creme px-8 pb-9 pt-5 shadow-[-30px_0_60px_-30px_rgba(26,28,25,.45)] transition-transform duration-500 ease-[cubic-bezier(.2,.8,.2,1)] ${aberta ? 'translate-x-0' : 'translate-x-full'}`
+  }, /*#__PURE__*/React.createElement(Pattern, {
+    className: "-inset-[12%] opacity-[.08]",
+    cor: "#373B3B",
+    tamanho: 110,
+    giro: -8,
+    esfuma: "radial-gradient(ellipse 80% 38% at 70% 96%, #000 0%, rgba(0,0,0,.45) 45%, transparent 78%)"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "flex items-center justify-between"
+  }, /*#__PURE__*/React.createElement(Logo, {
+    versao: "horizontal",
+    className: "h-[44px] w-auto"
+  }), /*#__PURE__*/React.createElement("button", {
+    ref: fecharRef,
+    type: "button",
+    onClick: aoFechar,
+    "aria-label": "Fechar menu",
+    className: "grid h-10 w-10 place-items-center rounded-full border border-borda text-tinta transition-colors hover:border-salvia hover:bg-areia"
+  }, /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 24 24",
+    className: "h-5 w-5",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.4",
+    strokeLinecap: "round",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M6 6l12 12M18 6L6 18"
+  })))), /*#__PURE__*/React.createElement("nav", {
+    "aria-label": "Menu",
+    className: "mt-14"
+  }, /*#__PURE__*/React.createElement("ul", null, NAV.map(n => /*#__PURE__*/React.createElement("li", {
+    key: n.id,
+    className: "border-b border-linho last:border-0"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: `#${n.id}`,
+    onClick: navegar(n.id),
+    className: "flex items-center justify-between py-4 font-display text-[34px] font-medium leading-none text-tinta transition-colors hover:text-terracota"
+  }, n.rotulo, /*#__PURE__*/React.createElement(Icone.seta, {
+    className: "h-5 w-5 text-salvia"
+  })))))), /*#__PURE__*/React.createElement("div", {
+    className: "mt-auto space-y-5"
+  }, /*#__PURE__*/React.createElement(SeloStatus, {
+    status: status
+  }), /*#__PURE__*/React.createElement("p", {
+    className: "text-[13.5px] leading-relaxed text-tinta-corpo"
+  }, CASA.rua, " \xB7 ", CASA.bairro, /*#__PURE__*/React.createElement("br", null), CASA.cidade), /*#__PURE__*/React.createElement("div", {
+    className: "grid grid-cols-2 gap-3"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: linkWhats('Olá! Vim pelo site do Jardim Gastronômico.'),
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "inline-flex h-12 items-center justify-center gap-2 rounded-full bg-salvia text-[13px] font-semibold text-creme transition-colors hover:bg-salvia-claro"
+  }, /*#__PURE__*/React.createElement(Icone.whats, {
+    className: "h-[18px] w-[18px]"
+  }), "WhatsApp"), /*#__PURE__*/React.createElement("a", {
+    href: linkMaps,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "inline-flex h-12 items-center justify-center gap-2 rounded-full border border-tinta/25 text-[13px] font-semibold text-tinta transition-colors hover:bg-areia"
+  }, /*#__PURE__*/React.createElement(Icone.pino, {
+    className: "h-[18px] w-[18px]"
+  }), "Mapa")))));
+}
+
+/* =====================================================================
+   HERO — fotografia do fim de tarde + logotipo
+   ===================================================================== */
+function Hero({
+  status
+}) {
+  const f = FOTOS.hero;
+  return /*#__PURE__*/React.createElement("section", {
+    id: "topo",
+    "aria-label": "Boas-vindas",
+    className: "on-dark relative isolate h-[100svh] min-h-[600px] w-full overflow-hidden bg-folha-mata text-creme"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0",
+    "aria-hidden": "true",
+    style: {
+      background: '#2A1B1E'
+    }
+  }), f && /*#__PURE__*/React.createElement("img", {
+    src: f.src,
+    srcSet: f.srcSet,
+    sizes: "100vw",
+    alt: f.alt,
+    fetchpriority: "high",
+    className: "absolute inset-0 h-full w-full object-cover",
+    style: {
+      objectPosition: f.foco
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0 bg-black/30 backdrop-blur-[1px]",
+    "aria-hidden": "true"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0",
+    "aria-hidden": "true",
+    style: {
+      background: 'radial-gradient(ellipse 52% 44% at 50% 50%, rgba(18,22,17,.55), rgba(18,22,17,0) 72%)'
+    }
+  }), /*#__PURE__*/React.createElement(Divisa, {
+    cor: "#FFF0E2",
+    baixo: true,
+    variante: 0,
+    className: "bottom-0 z-10"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "relative z-10 flex h-full flex-col items-center justify-center px-6"
+  }, /*#__PURE__*/React.createElement("h1", {
+    className: "sr-only"
+  }, "Jardim Gastron\xF4mico Garibaldi \u2014 Serra Ga\xFAcha"), /*#__PURE__*/React.createElement(Logo, {
+    branco: true,
+    className: "h-auto w-[min(62vw,340px)]"
+  }), /*#__PURE__*/React.createElement(SeloStatus, {
+    status: status,
+    claro: true,
+    className: "mt-12 rounded-full bg-folha/40 px-4 py-2 backdrop-blur-sm"
+  })));
+}
+
+/* =====================================================================
+   PÁTIO URBANO EM SVG — contêineres, decks, postes de ferro,
+   postes de ferro, palmeiras, floreiras e ombrelones
+   ===================================================================== */
+function Palmeira({
+  x,
+  yb,
+  h,
+  cor,
+  folhas = 9,
+  seed = 1,
+  detalhe = false
+}) {
+  const d = useMemo(() => {
+    const rnd = semente(seed),
+      cx = x + h * 0.06,
+      cy = yb - h,
+      L = h * 0.5,
+      fr = [];
+    for (let i = 0; i < folhas; i++) {
+      const a = -Math.PI / 2 + (i / (folhas - 1) - 0.5) * 2.9 + (rnd() - 0.5) * 0.2;
+      const len = L * (0.8 + rnd() * 0.3);
+      const ex = cx + Math.cos(a) * len,
+        ey = cy + Math.sin(a) * len * 0.55 + len * 0.35;
+      const mx = cx + Math.cos(a) * len * 0.55,
+        my = cy + Math.sin(a) * len * 0.75 - len * 0.12,
+        w = len * 0.09;
+      fr.push({
+        d: `M${cx} ${cy}Q${mx.toFixed(1)} ${(my - w).toFixed(1)} ${ex.toFixed(1)} ${ey.toFixed(1)}Q${mx.toFixed(1)} ${(my + w).toFixed(1)} ${cx} ${cy}Z`,
+        mx,
+        my,
+        ex,
+        ey
+      });
+    }
+    const tw = Math.max(2, h * 0.035);
+    const tronco = `M${x - tw} ${yb}Q${x + h * 0.02} ${yb - h * 0.5} ${cx - tw * 0.6} ${cy}L${cx + tw * 0.6} ${cy}Q${x + h * 0.05 + tw} ${yb - h * 0.5} ${x + tw} ${yb}Z`;
+    return {
+      fr,
+      tronco,
+      cx,
+      cy
+    };
+  }, [x, yb, h, folhas, seed]);
+  return /*#__PURE__*/React.createElement("g", {
+    fill: cor
+  }, /*#__PURE__*/React.createElement("path", {
+    d: d.tronco
+  }), d.fr.map((f, i) => /*#__PURE__*/React.createElement("path", {
+    key: i,
+    d: f.d
+  })), detalhe && d.fr.map((f, i) => /*#__PURE__*/React.createElement("path", {
+    key: `n${i}`,
+    d: `M${d.cx} ${d.cy}Q${f.mx.toFixed(1)} ${f.my.toFixed(1)} ${f.ex.toFixed(1)} ${f.ey.toFixed(1)}`,
+    fill: "none",
+    stroke: "#D9D7C4",
+    strokeWidth: ".6",
+    opacity: ".45"
+  })));
+}
+
+// Poste retrô de ferro com lanterna
+function Poste({
+  x,
+  yb,
+  h,
+  cor = '#1C1F1D',
+  aceso = false,
+  halo
+}) {
+  const t = yb - h;
+  return /*#__PURE__*/React.createElement("g", null, aceso && /*#__PURE__*/React.createElement("circle", {
+    cx: x,
+    cy: t + 9,
+    r: h * 0.34,
+    fill: `url(#${halo})`
+  }), /*#__PURE__*/React.createElement("g", {
+    fill: cor
+  }, /*#__PURE__*/React.createElement("path", {
+    d: `M${x - 7} ${yb}L${x - 4} ${yb - 14}H${x + 4}L${x + 7} ${yb}Z`
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: x - 1.7,
+    y: t + 18,
+    width: "3.4",
+    height: h - 32
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: x - 3.2,
+    y: yb - 32,
+    width: "6.4",
+    height: "4",
+    rx: "1"
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: x - 3.2,
+    y: t + 26,
+    width: "6.4",
+    height: "3",
+    rx: "1"
+  }), /*#__PURE__*/React.createElement("path", {
+    d: `M${x - 10} ${t + 2}L${x} ${t - 7}L${x + 10} ${t + 2}Z`
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: x,
+    cy: t - 9,
+    r: "2"
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: x - 7,
+    y: t + 16,
+    width: "14",
+    height: "3",
+    rx: "1"
+  })), /*#__PURE__*/React.createElement("path", {
+    d: `M${x - 6} ${t + 2}H${x + 6}L${x + 5} ${t + 16}H${x - 5}Z`,
+    fill: aceso ? '#FFE3A6' : '#5D6360',
+    stroke: cor,
+    strokeWidth: "1.2"
+  }));
+}
+
+// Contêiner industrial com nervuras e janela de atendimento com toldo
+function Conteiner({
+  x,
+  y,
+  w,
+  h,
+  cor = '#34383A',
+  nervura = '#2A2D2F',
+  janela,
+  luz = false,
+  halo
+}) {
+  const nerv = [];
+  for (let xi = x + 8; xi < x + w - 5; xi += 7) nerv.push(xi);
+  return /*#__PURE__*/React.createElement("g", null, /*#__PURE__*/React.createElement("rect", {
+    x: x,
+    y: y,
+    width: w,
+    height: h,
+    fill: cor
+  }), /*#__PURE__*/React.createElement("g", {
+    stroke: nervura,
+    strokeWidth: "2"
+  }, nerv.map(xi => /*#__PURE__*/React.createElement("line", {
+    key: xi,
+    x1: xi,
+    y1: y + 5,
+    x2: xi,
+    y2: y + h - 5
+  }))), /*#__PURE__*/React.createElement("g", {
+    fill: nervura
+  }, /*#__PURE__*/React.createElement("rect", {
+    x: x,
+    y: y,
+    width: w,
+    height: "5"
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: x,
+    y: y + h - 5,
+    width: w,
+    height: "5"
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: x,
+    y: y,
+    width: "5",
+    height: h
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: x + w - 5,
+    y: y,
+    width: "5",
+    height: h
+  })), janela && /*#__PURE__*/React.createElement("g", null, luz && /*#__PURE__*/React.createElement("ellipse", {
+    cx: janela[0] + janela[2] / 2,
+    cy: janela[1] + janela[3],
+    rx: janela[2] * 0.95,
+    ry: janela[3] * 1.4,
+    fill: `url(#${halo})`
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: janela[0],
+    y: janela[1],
+    width: janela[2],
+    height: janela[3],
+    fill: luz ? '#F7CD86' : '#EAD7B0'
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: janela[0],
+    y: janela[1] + janela[3] - 6,
+    width: janela[2],
+    height: "6",
+    fill: luz ? '#7A4C3C' : '#A66E58'
+  }), /*#__PURE__*/React.createElement("path", {
+    d: `M${janela[0] - 4} ${janela[1]}H${janela[0] + janela[2] + 4}L${janela[0] + janela[2] + 10} ${janela[1] - 12}H${janela[0] - 10}Z`,
+    fill: nervura
+  })));
+}
+
+// Mesa dobrável de madeira com duas cadeiras, sob ombrelone
+function MesaOmbrelone({
+  x,
+  yb,
+  s = 1,
+  silhueta
+}) {
+  const c = silhueta ? {
+    lona: silhueta,
+    faixa: silhueta,
+    madeira: silhueta,
+    haste: silhueta
+  } : {
+    lona: '#F1E6CF',
+    faixa: '#666B52',
+    madeira: '#8C5A47',
+    haste: '#2B2A26'
+  };
+  const topo = yb - 118 * s,
+    meia = 56 * s,
+    base = yb - 92 * s;
+  let bordas = '';
+  for (let i = 5; i > 0; i--) {
+    const xa = x - meia + i / 5 * 2 * meia,
+      xb = x - meia + (i - 1) / 5 * 2 * meia;
+    bordas += `Q${((xa + xb) / 2).toFixed(1)} ${(base + 6 * s).toFixed(1)} ${xb.toFixed(1)} ${base.toFixed(1)}`;
+  }
+  return /*#__PURE__*/React.createElement("g", null, /*#__PURE__*/React.createElement("rect", {
+    x: x - 1.2 * s,
+    y: topo,
+    width: 2.4 * s,
+    height: yb - topo - 36 * s,
+    fill: c.haste
+  }), /*#__PURE__*/React.createElement("path", {
+    d: `M${x - meia} ${base}Q${x - meia * 0.45} ${topo + 4 * s} ${x} ${topo}Q${x + meia * 0.45} ${topo + 4 * s} ${x + meia} ${base}${bordas}Z`,
+    fill: c.lona
+  }), !silhueta && /*#__PURE__*/React.createElement("path", {
+    d: `M${x - meia * 0.2} ${topo + 3 * s}L${x - meia * 0.3} ${base + 2 * s}M${x + meia * 0.2} ${topo + 3 * s}L${x + meia * 0.3} ${base + 2 * s}`,
+    stroke: c.faixa,
+    strokeWidth: 3 * s
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: x - 26 * s,
+    y: yb - 38 * s,
+    width: 52 * s,
+    height: 4 * s,
+    rx: "1",
+    fill: c.madeira
+  }), /*#__PURE__*/React.createElement("path", {
+    d: `M${x - 20 * s} ${yb - 34 * s}L${x + 18 * s} ${yb}M${x + 20 * s} ${yb - 34 * s}L${x - 18 * s} ${yb}`,
+    stroke: c.madeira,
+    strokeWidth: 2.6 * s
+  }), [-1, 1].map(l => {
+    const cx = x + l * 44 * s;
+    return /*#__PURE__*/React.createElement("g", {
+      key: l,
+      stroke: c.madeira,
+      fill: "none",
+      strokeLinecap: "round"
+    }, /*#__PURE__*/React.createElement("path", {
+      d: `M${cx - 9 * s} ${yb - 24 * s}H${cx + 9 * s}`,
+      strokeWidth: 3.4 * s
+    }), /*#__PURE__*/React.createElement("path", {
+      d: `M${cx + l * 8 * s} ${yb - 24 * s}L${cx + l * 11 * s} ${yb - 50 * s}M${cx - 8 * s} ${yb}L${cx + 8 * s} ${yb - 24 * s}M${cx + 8 * s} ${yb}L${cx - 8 * s} ${yb - 24 * s}`,
+      strokeWidth: 2.2 * s
+    }), /*#__PURE__*/React.createElement("path", {
+      d: `M${cx + l * 9.8 * s} ${yb - 40 * s}L${cx + l * 11 * s} ${yb - 50 * s}`,
+      strokeWidth: 5 * s
+    }));
+  }));
+}
+function SeloPet({
+  className = ''
+}) {
+  return /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 120 120",
+    className: className,
+    role: "img",
+    "aria-label": "Selo: pets s\xE3o bem-vindos"
+  }, /*#__PURE__*/React.createElement("defs", null, /*#__PURE__*/React.createElement("path", {
+    id: "cSelo",
+    d: "M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1 -86 0"
+  })), /*#__PURE__*/React.createElement("circle", {
+    cx: "60",
+    cy: "60",
+    r: "57",
+    fill: "#FFF0E2",
+    stroke: "#D2A070"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "60",
+    cy: "60",
+    r: "31",
+    fill: "none",
+    stroke: "#666B52",
+    strokeWidth: ".8",
+    strokeDasharray: "2 3"
+  }), /*#__PURE__*/React.createElement("text", {
+    fontFamily: "Inter, sans-serif",
+    fontSize: "8.6",
+    fontWeight: "600",
+    fill: "#55593F",
+    style: {
+      letterSpacing: '0.2em'
+    }
+  }, /*#__PURE__*/React.createElement("textPath", {
+    href: "#cSelo"
+  }, "PETS S\xC3O BEM-VINDOS \xB7 PET FRIENDLY \xB7")), /*#__PURE__*/React.createElement("g", {
+    transform: "translate(46 44) scale(1.15)",
+    fill: "#BE523C"
+  }, /*#__PURE__*/React.createElement("ellipse", {
+    cx: "12",
+    cy: "16",
+    rx: "4.6",
+    ry: "3.8"
+  }), /*#__PURE__*/React.createElement("ellipse", {
+    cx: "6.2",
+    cy: "10.6",
+    rx: "1.9",
+    ry: "2.4"
+  }), /*#__PURE__*/React.createElement("ellipse", {
+    cx: "9.6",
+    cy: "6.8",
+    rx: "1.9",
+    ry: "2.5"
+  }), /*#__PURE__*/React.createElement("ellipse", {
+    cx: "14.4",
+    cy: "6.8",
+    rx: "1.9",
+    ry: "2.5"
+  }), /*#__PURE__*/React.createElement("ellipse", {
+    cx: "17.8",
+    cy: "10.6",
+    rx: "1.9",
+    ry: "2.4"
+  })));
+}
+function Moldura({
+  children,
+  proporcao,
+  className = ''
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    className: `rounded-t-full border border-borda bg-areia p-[6px] shadow-[0_30px_50px_-38px_rgba(43,51,42,.55)] ${className}`
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "overflow-hidden rounded-t-full",
+    style: {
+      aspectRatio: proporcao
+    }
+  }, children));
+}
+
+/* =====================================================================
+   SEÇÃO 1 — O JARDIM
+   ===================================================================== */
+const DETALHES = [{
+  titulo: 'Pátio em vários níveis',
+  texto: 'Decks de madeira e escadas ligando os ambientes.',
+  icone: /*#__PURE__*/React.createElement("path", {
+    d: "M3 20h4v-4h4v-4h4V8h4V4h2M3 20h18"
+  })
+}, {
+  titulo: 'Sete restaurantes',
+  texto: 'Hambúrguer, sushi, pizza, parrilla, gelato, chopp e bistrô.',
+  icone: /*#__PURE__*/React.createElement("path", {
+    d: "M3 7h18v11H3zM7 7v11M11 7v11M15 7v11M3 5h18"
+  })
+}, {
+  titulo: 'Crianças e pets',
+  texto: 'Espaço para as crianças brincarem e pets bem-vindos na guia.',
+  icone: /*#__PURE__*/React.createElement("path", {
+    d: "M12 19.5c-3 0-5-1.4-5-3.4 0-2.3 2.4-4.4 5-4.4s5 2.1 5 4.4c0 2-2 3.4-5 3.4zM5.4 11.2a1.7 2.1 0 1 0 .1 0M9.4 6.6a1.7 2.2 0 1 0 .1 0M14.6 6.6a1.7 2.2 0 1 0 .1 0M18.6 11.2a1.7 2.1 0 1 0 .1 0"
+  })
+}, {
+  titulo: 'Mesas ao ar livre',
+  texto: 'Mesas de madeira, guarda-sóis e palmeiras, para até 300 pessoas.',
+  icone: /*#__PURE__*/React.createElement("path", {
+    d: "M12 21V11M12 11C9 7 5 7 3 9M12 11c3-4 7-4 9-2M12 11c-1-4-4-6-7-6M12 11c1-4 4-6 7-6M8 21h8"
+  })
+}];
+function OJardim() {
+  return /*#__PURE__*/React.createElement("section", {
+    id: "jardim",
+    "aria-labelledby": "t-jardim",
+    className: "papel relative overflow-hidden bg-creme py-24 sm:py-32"
+  }, /*#__PURE__*/React.createElement(Pattern, {
+    className: "-inset-[12%] opacity-[.08]",
+    tamanho: 140,
+    giro: -9,
+    esfuma: "radial-gradient(ellipse 40% 46% at 14% 38%, #000 0%, rgba(0,0,0,.5) 42%, transparent 76%)"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto grid max-w-7xl items-center gap-16 px-5 sm:px-8 lg:grid-cols-12 lg:gap-12"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "relative mx-auto w-full max-w-[540px] lg:col-span-6 lg:max-w-none lg:pr-6"
+  }, /*#__PURE__*/React.createElement("figure", {
+    className: "relative z-0 w-[64%]"
+  }, /*#__PURE__*/React.createElement(Moldura, {
+    proporcao: "3 / 4"
+  }, /*#__PURE__*/React.createElement("img", {
+    src: FOTOS.mesas.src,
+    alt: FOTOS.mesas.alt,
+    loading: "lazy",
+    className: "h-full w-full object-cover"
+  })), /*#__PURE__*/React.createElement("figcaption", {
+    className: "mt-3 max-w-[70%] font-display text-[16px] italic leading-snug text-tinta-corpo"
+  }, "As mesas do p\xE1tio no fim da tarde.")), /*#__PURE__*/React.createElement("figure", {
+    className: "relative z-10 -mt-[40%] ml-auto w-[54%]"
+  }, /*#__PURE__*/React.createElement(Moldura, {
+    proporcao: "772 / 612"
+  }, /*#__PURE__*/React.createElement("img", {
+    src: FOTOS.alameda.src,
+    alt: FOTOS.alameda.alt,
+    loading: "lazy",
+    className: "h-full w-full object-cover"
+  })), /*#__PURE__*/React.createElement(SeloPet, {
+    className: "absolute -left-9 -top-7 w-[92px] -rotate-12 drop-shadow-[0_8px_14px_rgba(43,51,42,.18)] transition-transform duration-500 hover:rotate-0 sm:-left-12 sm:w-[112px]"
+  }), /*#__PURE__*/React.createElement("figcaption", {
+    className: "mt-3 text-right font-display text-[16px] italic leading-snug text-tinta-corpo"
+  }, "O p\xE1tio durante o dia."))), /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-6 lg:pl-4"
+  }, /*#__PURE__*/React.createElement(Sobrelinha, null, "O Jardim"), /*#__PURE__*/React.createElement("h2", {
+    id: "t-jardim",
+    className: "mt-6 font-display text-[42px] font-[330] leading-[1.02] text-tinta sm:text-[56px] xl:text-[64px]"
+  }, "Um p\xE1tio gastron\xF4mico ", /*#__PURE__*/React.createElement("em", {
+    className: "font-[520] text-terracota fr-suave"
+  }, "a c\xE9u aberto"), " no centro de Garibaldi."), /*#__PURE__*/React.createElement("div", {
+    className: "mt-8 max-w-texto space-y-5 text-[16.5px] leading-[1.75] text-tinta-corpo"
+  }, /*#__PURE__*/React.createElement("p", null, "O Jardim Gastron\xF4mico fica na Rua Buarque de Macedo, no Centro Hist\xF3rico de Garibaldi. S\xE3o sete restaurantes em volta de um p\xE1tio a c\xE9u aberto, com mesas na sombra das palmeiras e nos decks de madeira."), /*#__PURE__*/React.createElement("p", null, "Cada restaurante tem o pr\xF3prio balc\xE3o: voc\xEA pede onde quiser, senta em qualquer mesa do p\xE1tio e pode juntar pratos de casas diferentes na mesma mesa. A entrada \xE9 livre, crian\xE7as e pets s\xE3o bem-vindos e, de sexta a domingo, tem m\xFAsica ao vivo no palco central.")), /*#__PURE__*/React.createElement("dl", {
+    className: "mt-10 grid gap-x-10 gap-y-1 sm:grid-cols-2"
+  }, DETALHES.map(d => /*#__PURE__*/React.createElement("div", {
+    key: d.titulo,
+    className: "flex gap-4 py-4"
+  }, /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 24 24",
+    className: "mt-0.5 h-6 w-6 shrink-0 text-salvia",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.3",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    "aria-hidden": "true"
+  }, d.icone), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("dt", {
+    className: "font-display text-[21px] font-semibold leading-tight text-tinta"
+  }, d.titulo), /*#__PURE__*/React.createElement("dd", {
+    className: "mt-1 text-[14px] leading-relaxed text-tinta-corpo"
+  }, d.texto))))), /*#__PURE__*/React.createElement("p", {
+    className: "mt-8 font-display text-[34px] font-[380] italic leading-none text-terracota fr-suave"
+  }, "Aberto de quinta a domingo."))));
+}
+
+/* =====================================================================
+   SEÇÃO 2 — AO ENTARDECER (a gambiarra acende)
+   ===================================================================== */
+function useVisivel(ref, rootMargin = '0px 0px -35% 0px') {
+  const [vis, setVis] = useState(false);
+  useEffect(() => {
+    if (movimentoReduzido() || !('IntersectionObserver' in window)) {
+      setVis(true);
+      return;
+    }
+    const io = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting) {
+        setVis(true);
+        io.disconnect();
+      }
+    }, {
+      rootMargin
+    });
+    io.observe(ref.current);
+    return () => io.disconnect();
+  }, []);
+  return vis;
+}
+function Gambiarra({
+  acesa
+}) {
+  const ref = useRef(null);
+  const [larg, setLarg] = useState(1280);
+  useEffect(() => {
+    const ro = new ResizeObserver(([e]) => setLarg(Math.max(320, Math.round(e.contentRect.width))));
+    ro.observe(ref.current);
+    return () => ro.disconnect();
+  }, []);
+  const estreito = larg < 640,
+    alt = estreito ? 210 : 260;
+  const {
+    fios,
+    lampadas
+  } = useMemo(() => {
+    const rnd = semente(33);
+    const defs = [{
+      a: [-0.03, 0.08],
+      b: [0.58, 0.03],
+      sag: 0.22,
+      r: 4.6,
+      esp: 56
+    }, {
+      a: [0.42, 0.02],
+      b: [1.03, 0.1],
+      sag: 0.24,
+      r: 4.6,
+      esp: 56
+    }, {
+      a: [-0.03, 0.3],
+      b: [1.03, 0.24],
+      sag: 0.32,
+      r: 7,
+      esp: 82
+    }];
+    const fios = [],
+      lampadas = [];
+    defs.forEach((f, fi) => {
+      const P0 = [f.a[0] * larg, f.a[1] * alt],
+        P2 = [f.b[0] * larg, f.b[1] * alt];
+      const P1 = [(P0[0] + P2[0]) / 2, (P0[1] + P2[1]) / 2 + 2 * f.sag * alt];
+      fios.push({
+        d: `M${P0[0].toFixed(1)} ${P0[1].toFixed(1)}Q${P1[0].toFixed(1)} ${P1[1].toFixed(1)} ${P2[0].toFixed(1)} ${P2[1].toFixed(1)}`,
+        frente: fi === 2
+      });
+      const n = Math.max(6, Math.round(Math.hypot(P2[0] - P0[0], P2[1] - P0[1]) / (f.esp * (estreito ? 0.72 : 1))));
+      for (let i = 1; i < n; i++) {
+        const t = i / n;
+        const x = (1 - t) ** 2 * P0[0] + 2 * (1 - t) * t * P1[0] + t * t * P2[0];
+        const y = (1 - t) ** 2 * P0[1] + 2 * (1 - t) * t * P1[1] + t * t * P2[1];
+        if (x < -10 || x > larg + 10) continue;
+        const r = f.r * (estreito ? 0.85 : 1) * (0.92 + rnd() * 0.16),
+          queda = 6 + rnd() * 7;
+        lampadas.push({
+          x,
+          y,
+          queda,
+          r,
+          cy: y + queda + r * 1.1,
+          d: x / larg * 1.5 + fi * 0.25 + rnd() * 0.2,
+          resp: 2.6 + rnd() * 2.4,
+          frente: fi === 2
+        });
+      }
+    });
+    return {
+      fios,
+      lampadas
+    };
+  }, [larg, estreito, alt]);
+  return /*#__PURE__*/React.createElement("div", {
+    ref: ref,
+    className: "w-full",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("svg", {
+    width: "100%",
+    height: alt,
+    viewBox: `0 0 ${larg} ${alt}`,
+    className: `block overflow-visible ${acesa ? 'acesa' : ''}`
+  }, /*#__PURE__*/React.createElement("defs", null, /*#__PURE__*/React.createElement("radialGradient", {
+    id: "halo"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: "0",
+    stopColor: "#FFD796",
+    stopOpacity: ".8"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: ".3",
+    stopColor: "#FFC56E",
+    stopOpacity: ".3"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "1",
+    stopColor: "#FFC56E",
+    stopOpacity: "0"
+  }))), fios.map((f, i) => /*#__PURE__*/React.createElement("path", {
+    key: i,
+    d: f.d,
+    fill: "none",
+    stroke: "#1A1012",
+    strokeOpacity: ".85",
+    strokeWidth: f.frente ? 1.5 : 1
+  })), lampadas.map((l, i) => /*#__PURE__*/React.createElement("g", {
+    key: i,
+    className: "lampada",
+    style: {
+      '--d': `${l.d.toFixed(2)}s`,
+      '--r': `${l.resp.toFixed(2)}s`,
+      transformOrigin: `${l.x.toFixed(1)}px ${l.y.toFixed(1)}px`
+    }
+  }, /*#__PURE__*/React.createElement("circle", {
+    className: "brilho",
+    cx: l.x,
+    cy: l.cy,
+    r: l.r * (l.frente ? 7.5 : 6),
+    fill: "url(#halo)"
+  }), /*#__PURE__*/React.createElement("line", {
+    x1: l.x,
+    y1: l.y,
+    x2: l.x,
+    y2: l.y + l.queda,
+    stroke: "#1A1012",
+    strokeWidth: "1"
+  }), /*#__PURE__*/React.createElement("rect", {
+    x: l.x - l.r * 0.42,
+    y: l.y + l.queda - 1,
+    width: l.r * 0.84,
+    height: l.r * 0.7,
+    rx: "1",
+    fill: "#2A2A26"
+  }), /*#__PURE__*/React.createElement("circle", {
+    className: "vidro",
+    cx: l.x,
+    cy: l.cy,
+    r: l.r
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: l.x - l.r * 0.35,
+    cy: l.cy - l.r * 0.35,
+    r: l.r * 0.28,
+    fill: "#fff",
+    opacity: ".5"
+  })))));
+}
+const ESTRELAS = (() => {
+  const r = semente(99);
+  return Array.from({
+    length: 70
+  }, () => ({
+    x: r() * 100,
+    y: r() * 100,
+    s: r() < 0.15 ? 2.4 : 1.4,
+    t: 2.5 + r() * 4,
+    d: -r() * 5
+  }));
+})();
+const DESTAQUES = [{
+  titulo: 'Espumantes da Serra',
+  detalhe: 'Brut · Nature · Moscatel',
+  texto: 'Garibaldi é a Capital Nacional do Espumante. Os rótulos da região são servidos em taça ou em garrafa.',
+  icone: /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("g", {
+    transform: "rotate(-12 18 40)"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M14 8h8c0 9-1 15-4 17-3-2-4-8-4-17zM18 25v14M14 39.5h8"
+  })), /*#__PURE__*/React.createElement("g", {
+    transform: "rotate(12 30 40)"
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M26 8h8c0 9-1 15-4 17-3-2-4-8-4-17zM30 25v14M26 39.5h8"
+  })), /*#__PURE__*/React.createElement("path", {
+    d: "M24 2.5v3M20.5 4.5l1.4 2M27.5 4.5l-1.4 2"
+  }))
+}, {
+  titulo: 'Chopp Artesanal',
+  detalhe: 'Cervejaria Ranch Beer',
+  texto: 'A Cervejaria Ranch Beer serve chopp artesanal e cervejas especiais direto da torneira.',
+  icone: /*#__PURE__*/React.createElement("path", {
+    d: "M12 13h18v25a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3zM30 18h4a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4h-4M12 13c-.5-4 2.6-6.2 5.8-5 1.2-3.2 6.4-3.2 7.4 0 3.2-1.2 6 1.2 4.8 5M17.5 20v14M23.5 20v14"
+  })
+}, {
+  titulo: 'Parrilla & Pizzas',
+  detalhe: 'Porão da Parrilla · Nonna Bianca',
+  texto: 'O Porão da Parrilla faz cortes de carne na brasa e a Nonna Bianca assa as pizzas em forno a lenha.',
+  icone: /*#__PURE__*/React.createElement("path", {
+    d: "M24 4c4 5 6 8.5 6 12a6 6 0 0 1-12 0c0-2 1-4 2.4-5.4.3 2 1.3 3.2 2.6 3.6-.4-3.5.2-6.6 1-10.2zM7 26h34M10 26l3 14M38 26l-3 14M14 32h20M16 26v6M22 26v6M28 26v6M34 26v6"
+  })
+}];
+
+// O pátio à noite: contêineres com janelas acesas, decks, postes de ferro, palmeiras e ombrelones
+function Horizonte() {
+  const postes = [[248, 114], [566, 104], [804, 122], [1062, 110], [1330, 116]];
+  return /*#__PURE__*/React.createElement("div", {
+    className: "relative mt-16 h-[170px] w-full sm:mt-24 sm:h-[200px]",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "absolute inset-0",
+    style: {
+      background: 'radial-gradient(ellipse 60% 90% at 50% 100%, rgba(255,196,120,.14), rgba(255,196,120,0) 70%)'
+    }
+  }), /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 1440 200",
+    preserveAspectRatio: "xMidYMax slice",
+    className: "absolute inset-0 h-full w-full"
+  }, /*#__PURE__*/React.createElement("defs", null, /*#__PURE__*/React.createElement("radialGradient", {
+    id: "hLuz"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: "0",
+    stopColor: "#FFD58F",
+    stopOpacity: ".55"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "1",
+    stopColor: "#FFD58F",
+    stopOpacity: "0"
+  })), /*#__PURE__*/React.createElement("radialGradient", {
+    id: "hJanela"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: "0",
+    stopColor: "#F6C27A",
+    stopOpacity: ".45"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "1",
+    stopColor: "#F6C27A",
+    stopOpacity: "0"
+  }))), /*#__PURE__*/React.createElement("path", {
+    d: "M0 110H90V96H150V110H260V88L282 72L304 88H420V104H560V92H640V108H760V84H820V70H840V84H900V100H1040V90L1062 74L1084 90H1200V104H1320V94H1440V200H0Z",
+    fill: "#34242A"
+  }), [[120, 190, 150, 2], [700, 190, 170, 3], [1210, 190, 160, 5], [1400, 190, 130, 7]].map(([x, yb, h, s]) => /*#__PURE__*/React.createElement(Palmeira, {
+    key: s,
+    x: x,
+    yb: yb,
+    h: h,
+    cor: "#28191D",
+    seed: s
+  })), /*#__PURE__*/React.createElement("path", {
+    d: "M0 200V168H330V178H350V188H370V200Z",
+    fill: "#1E1416"
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M820 200V160H1100V170H1116V180H1132V190H1148V200Z",
+    fill: "#1E1416"
+  }), /*#__PURE__*/React.createElement(Conteiner, {
+    x: 40,
+    y: 96,
+    w: 250,
+    h: 72,
+    cor: "#1C1315",
+    nervura: "#150E10",
+    janela: [90, 120, 110, 26],
+    luz: true,
+    halo: "hJanela"
+  }), /*#__PURE__*/React.createElement(Conteiner, {
+    x: 400,
+    y: 112,
+    w: 200,
+    h: 82,
+    cor: "#1C1315",
+    nervura: "#150E10",
+    janela: [440, 138, 90, 26],
+    luz: true,
+    halo: "hJanela"
+  }), /*#__PURE__*/React.createElement(Conteiner, {
+    x: 850,
+    y: 88,
+    w: 230,
+    h: 72,
+    cor: "#1C1315",
+    nervura: "#150E10",
+    janela: [890, 112, 100, 26],
+    luz: true,
+    halo: "hJanela"
+  }), /*#__PURE__*/React.createElement(Conteiner, {
+    x: 900,
+    y: 30,
+    w: 170,
+    h: 58,
+    cor: "#221619",
+    nervura: "#150E10",
+    janela: [930, 50, 70, 22],
+    luz: true,
+    halo: "hJanela"
+  }), /*#__PURE__*/React.createElement(Conteiner, {
+    x: 1180,
+    y: 108,
+    w: 220,
+    h: 86,
+    cor: "#1C1315",
+    nervura: "#150E10",
+    janela: [1220, 134, 100, 26],
+    luz: true,
+    halo: "hJanela"
+  }), postes.map(([x, h]) => /*#__PURE__*/React.createElement(Poste, {
+    key: x,
+    x: x,
+    yb: 196,
+    h: h,
+    cor: "#140D0F",
+    aceso: true,
+    halo: "hLuz"
+  })), [[640, 196, 1], [724, 196, 0.9], [1150, 196, 1]].map(([x, yb, s]) => /*#__PURE__*/React.createElement(MesaOmbrelone, {
+    key: x,
+    x: x,
+    yb: yb,
+    s: s,
+    silhueta: "#170F11"
+  })), /*#__PURE__*/React.createElement("rect", {
+    x: "0",
+    y: "194",
+    width: "1440",
+    height: "6",
+    fill: "#170F11"
+  })));
+}
+function Entardecer() {
+  const ref = useRef(null);
+  const acesa = useVisivel(ref);
+  return /*#__PURE__*/React.createElement("section", {
+    id: "entardecer",
+    "aria-labelledby": "t-entardecer",
+    className: "on-dark relative overflow-hidden bg-folha-noite text-creme"
+  }, /*#__PURE__*/React.createElement(Divisa, {
+    cor: "#FFF0E2",
+    variante: 1,
+    className: "top-0 z-10"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "pointer-events-none absolute inset-x-0 top-[150px] h-[620px]",
+    "aria-hidden": "true"
+  }, ESTRELAS.map((e, i) => /*#__PURE__*/React.createElement("span", {
+    key: i,
+    className: "estrela absolute rounded-full bg-creme",
+    style: {
+      left: `${e.x}%`,
+      top: `${e.y}%`,
+      width: e.s,
+      height: e.s,
+      '--t': `${e.t}s`,
+      '--d': `${e.d}s`
+    }
+  }))), /*#__PURE__*/React.createElement("svg", {
+    className: "absolute right-[9%] top-[130px] h-11 w-11 drop-shadow-[0_0_14px_rgba(243,239,230,.45)] sm:top-[150px]",
+    viewBox: "0 0 48 48",
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("defs", null, /*#__PURE__*/React.createElement("mask", {
+    id: "mLua"
+  }, /*#__PURE__*/React.createElement("rect", {
+    width: "48",
+    height: "48",
+    fill: "#fff"
+  }), /*#__PURE__*/React.createElement("circle", {
+    cx: "31",
+    cy: "18",
+    r: "15",
+    fill: "#000"
+  }))), /*#__PURE__*/React.createElement("circle", {
+    cx: "24",
+    cy: "24",
+    r: "16",
+    fill: "#FFF0E2",
+    mask: "url(#mLua)",
+    opacity: ".92"
+  })), /*#__PURE__*/React.createElement("div", {
+    ref: ref,
+    className: "relative pt-[150px] sm:pt-[190px]"
+  }, /*#__PURE__*/React.createElement(Gambiarra, {
+    acesa: acesa
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "relative mx-auto max-w-7xl px-5 sm:px-8"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto max-w-3xl text-center"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "font-display text-[40px] font-[360] italic leading-none text-lampada fr-suave sm:text-[52px]"
+  }, "ao entardecer"), /*#__PURE__*/React.createElement("h2", {
+    id: "t-entardecer",
+    className: "mt-5 font-display text-[40px] font-[330] leading-[1.04] text-creme sm:text-[58px]"
+  }, "\xC0 noite, as luzes acendem e o p\xE1tio fica cheio."), /*#__PURE__*/React.createElement("p", {
+    className: "mx-auto mt-7 max-w-texto text-[16.5px] leading-[1.75] text-[#EBD3C3]"
+  }, "No fim da tarde, os cord\xF5es de luz acendem sobre o p\xE1tio. \xC9 o hor\xE1rio de maior movimento: cozinhas abertas, mesas cheias e, de sexta a domingo, m\xFAsica ao vivo no palco central.")), /*#__PURE__*/React.createElement("ul", {
+    className: "mt-16 grid gap-12 pt-4 md:grid-cols-3 md:gap-14"
+  }, DESTAQUES.map(d => /*#__PURE__*/React.createElement("li", {
+    key: d.titulo
+  }, /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 48 48",
+    className: "h-11 w-11 text-lampada",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.3",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    "aria-hidden": "true"
+  }, d.icone), /*#__PURE__*/React.createElement("h3", {
+    className: "mt-5 font-display text-[30px] font-medium leading-tight text-creme"
+  }, d.titulo), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-[15px] leading-relaxed text-[#DCC3B2]"
+  }, d.texto), /*#__PURE__*/React.createElement("p", {
+    className: "mt-5 text-[11px] font-semibold uppercase tracking-rotulo text-lampada/85"
+  }, d.detalhe))))), /*#__PURE__*/React.createElement(Horizonte, null)));
+}
+
+/* =====================================================================
+   SEÇÃO 3 — GASTRONOMIA E OPERAÇÕES
+   ===================================================================== */
+const CATEGORIAS = [{
+  id: 'todos',
+  rotulo: 'Todos'
+}, {
+  id: 'parrilla',
+  rotulo: 'Parrilla & Carnes'
+}, {
+  id: 'pizzas',
+  rotulo: 'Pizzas'
+}, {
+  id: 'burguers',
+  rotulo: 'Burguers'
+}, {
+  id: 'japones',
+  rotulo: 'Japonês'
+}, {
+  id: 'cervejas',
+  rotulo: 'Cervejas & Drinks'
+}, {
+  id: 'sobremesas-bistro',
+  rotulo: 'Sobremesas & Bistrô'
+}];
+
+// Os 7 estabelecimentos oficiais do Jardim, cada um em um contêiner em volta do pátio.
+const CASAS = [{
+  cat: 'burguers',
+  nome: 'Buarque Burguer',
+  produto: 'Hambúrgueres Artesanais'
+}, {
+  cat: 'japones',
+  nome: 'Niwa Sushi',
+  produto: 'Culinária Japonesa & Cumbucas de Sushi'
+}, {
+  cat: 'pizzas',
+  nome: 'Nonna Bianca Pizzaria',
+  produto: 'Pizzas Artesanais Assadas em Forno a Lenha'
+}, {
+  cat: 'parrilla',
+  nome: 'Porão da Parrilla',
+  produto: 'Parrilla & Cortes Especiais de Carne'
+}, {
+  cat: 'sobremesas-bistro',
+  nome: 'Gelato in Giardine',
+  produto: 'Gelatos Artesanais & Sobremesas'
+}, {
+  cat: 'cervejas',
+  nome: 'Cervejaria Ranch Beer',
+  produto: 'Chopp Artesanal & Cervejas Especiais'
+}, {
+  cat: 'sobremesas-bistro',
+  nome: 'Prati Bistrô',
+  produto: 'Gastronomia Contemporânea & Pratos do Dia'
+}];
+function Abas({
+  ativa,
+  setAtiva,
+  contagem
+}) {
+  const refs = useRef({}),
+    lista = useRef(null),
+    montou = useRef(false);
+  const [marca, setMarca] = useState({
+    left: 0,
+    width: 0
+  });
+  const medir = useCallback(() => {
+    const el = refs.current[ativa];
+    if (el) setMarca({
+      left: el.offsetLeft,
+      width: el.offsetWidth
+    });
+  }, [ativa]);
+  useEffect(() => {
+    medir();
+    const el = refs.current[ativa];
+    if (montou.current && el) el.scrollIntoView({
+      block: 'nearest',
+      inline: 'nearest',
+      behavior: movimentoReduzido() ? 'auto' : 'smooth'
+    });
+    montou.current = true;
+  }, [ativa]);
+  useEffect(() => {
+    const ro = new ResizeObserver(medir);
+    ro.observe(lista.current);
+    document.fonts && document.fonts.ready.then(medir);
+    return () => ro.disconnect();
+  }, [medir]);
+  const teclado = e => {
+    const i = CATEGORIAS.findIndex(c => c.id === ativa);
+    let j = null;
+    if (e.key === 'ArrowRight') j = (i + 1) % CATEGORIAS.length;
+    if (e.key === 'ArrowLeft') j = (i - 1 + CATEGORIAS.length) % CATEGORIAS.length;
+    if (e.key === 'Home') j = 0;
+    if (e.key === 'End') j = CATEGORIAS.length - 1;
+    if (j === null) return;
+    e.preventDefault();
+    setAtiva(CATEGORIAS[j].id);
+    refs.current[CATEGORIAS[j].id].focus();
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    className: "no-scrollbar -mx-5 overflow-x-auto px-5 sm:mx-0 sm:px-0"
+  }, /*#__PURE__*/React.createElement("div", {
+    ref: lista,
+    role: "tablist",
+    "aria-label": "Categorias do card\xE1pio",
+    onKeyDown: teclado,
+    className: "relative flex w-max min-w-full"
+  }, CATEGORIAS.map(c => /*#__PURE__*/React.createElement("button", {
+    key: c.id,
+    ref: el => refs.current[c.id] = el,
+    type: "button",
+    role: "tab",
+    id: `aba-${c.id}`,
+    "aria-selected": ativa === c.id,
+    "aria-controls": "painel-cardapio",
+    tabIndex: ativa === c.id ? 0 : -1,
+    onClick: () => setAtiva(c.id),
+    className: `relative whitespace-nowrap px-4 pb-4 pt-2 text-[14.5px] font-medium transition-colors first:pl-0 ${ativa === c.id ? 'text-tinta' : 'text-tinta-suave hover:text-tinta'}`
+  }, c.rotulo, /*#__PURE__*/React.createElement("sup", {
+    className: "ml-1 text-[10px] font-semibold text-salvia-profundo tnum"
+  }, contagem[c.id]))), /*#__PURE__*/React.createElement("span", {
+    "aria-hidden": "true",
+    className: "pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-borda to-transparent"
+  }), /*#__PURE__*/React.createElement("svg", {
+    "aria-hidden": "true",
+    viewBox: "0 0 100 10",
+    preserveAspectRatio: "none",
+    className: "pointer-events-none absolute -bottom-[5px] h-[10px] transition-[left,width] duration-500 ease-[cubic-bezier(.3,.9,.3,1)]",
+    style: {
+      left: marca.left,
+      width: marca.width
+    }
+  }, /*#__PURE__*/React.createElement("path", {
+    d: "M2 6C20 2 45 9 60 5S90 3 98 5",
+    fill: "none",
+    stroke: "#BE523C",
+    strokeWidth: "2.4",
+    strokeLinecap: "round",
+    vectorEffect: "non-scaling-stroke"
+  }))));
+}
+
+// "largo": o último cartão de uma lista ímpar ocupa duas colunas, para a grade fechar sem buraco.
+function CartaoCasa({
+  c,
+  i,
+  largo
+}) {
+  return /*#__PURE__*/React.createElement("li", {
+    className: `entra group relative flex min-h-[180px] flex-col justify-between overflow-hidden rounded-[3px] border border-borda bg-areia p-7 transition-[transform,box-shadow,border-color] duration-300 hover:-translate-y-1 hover:border-salvia hover:shadow-[0_24px_40px_-30px_rgba(43,51,42,.6)] ${largo ? 'sm:col-span-2' : ''}`,
+    style: {
+      animationDelay: `${Math.min(i, 9) * 45}ms`
+    }
+  }, /*#__PURE__*/React.createElement("img", {
+    src: MARCA.simbolo.src,
+    alt: "",
+    "aria-hidden": "true",
+    className: "pointer-events-none absolute -bottom-6 -right-3 w-20 -rotate-[18deg] opacity-[.08] transition-[transform,opacity] duration-500 group-hover:rotate-0 group-hover:opacity-20"
+  }), /*#__PURE__*/React.createElement("h3", {
+    className: "relative font-display text-[30px] font-[460] leading-[1.04] text-tinta fr-meio"
+  }, c.nome), /*#__PURE__*/React.createElement("p", {
+    className: "relative mt-8 max-w-[26ch] text-[15px] leading-snug text-tinta-corpo"
+  }, c.produto));
+}
+function Gastronomia() {
+  const [cat, setCat] = useState('todos');
+  const lista = cat === 'todos' ? CASAS : CASAS.filter(c => c.cat === cat);
+  const contagem = useMemo(() => Object.fromEntries(CATEGORIAS.map(c => [c.id, c.id === 'todos' ? CASAS.length : CASAS.filter(x => x.cat === c.id).length])), []);
+  return /*#__PURE__*/React.createElement("section", {
+    id: "gastronomia",
+    "aria-labelledby": "t-gastro",
+    className: "papel relative overflow-hidden bg-creme pb-24 pt-32 sm:pb-32 sm:pt-40"
+  }, /*#__PURE__*/React.createElement(Divisa, {
+    cor: "#211719",
+    variante: 2,
+    className: "top-0 z-10"
+  }), /*#__PURE__*/React.createElement(Pattern, {
+    className: "-inset-[12%] opacity-[.09]",
+    tamanho: 130,
+    giro: 8,
+    esfuma: "radial-gradient(ellipse 40% 44% at 90% 32%, #000 0%, rgba(0,0,0,.5) 40%, transparent 74%)"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto max-w-7xl px-5 sm:px-8"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-8 lg:grid-cols-12 lg:items-end"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-7"
+  }, /*#__PURE__*/React.createElement(Sobrelinha, null, "Gastronomia"), /*#__PURE__*/React.createElement("h2", {
+    id: "t-gastro",
+    className: "mt-6 font-display text-[42px] font-[330] leading-[1.02] text-tinta sm:text-[56px]"
+  }, "Sete restaurantes, um s\xF3 ", /*#__PURE__*/React.createElement("em", {
+    className: "font-[520] text-terracota fr-suave"
+  }, "p\xE1tio"), ".")), /*#__PURE__*/React.createElement("p", {
+    className: "max-w-texto text-[16px] leading-[1.75] text-tinta-corpo lg:col-span-5"
+  }, "Cada restaurante ocupa um cont\xEAiner em volta do p\xE1tio. Voc\xEA pede no balc\xE3o de cada um e pode juntar pratos de casas diferentes na mesma mesa.")), /*#__PURE__*/React.createElement("div", {
+    className: "mt-14"
+  }, /*#__PURE__*/React.createElement(Abas, {
+    ativa: cat,
+    setAtiva: setCat,
+    contagem: contagem
+  })), /*#__PURE__*/React.createElement("ul", {
+    key: cat,
+    id: "painel-cardapio",
+    role: "tabpanel",
+    "aria-labelledby": `aba-${cat}`,
+    className: "mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4"
+  }, lista.map((c, i) => /*#__PURE__*/React.createElement(CartaoCasa, {
+    key: c.nome,
+    c: c,
+    i: i,
+    largo: lista.length % 2 === 1 && i === lista.length - 1
+  })))));
+}
+
+/* =====================================================================
+   SEÇÃO 4 — PROGRAMAÇÃO CULTURAL
+   ===================================================================== */
+const EVENTOS = [{
+  dia: 5,
+  nome: 'Sexta',
+  ini: 20 * 60,
+  fim: 23 * 60,
+  titulo: 'Jazz no Jardim',
+  tags: ['Música ao vivo', 'Jazz & bossa'],
+  texto: 'Trio acústico tocando jazz e bossa nova no palco central.'
+}, {
+  dia: 6,
+  nome: 'Sábado',
+  ini: 19 * 60 + 30,
+  fim: 23 * 60,
+  titulo: 'Voz & Violão',
+  tags: ['Música ao vivo', 'Acústico'],
+  texto: 'Voz e violão com MPB, rock gaúcho e sucessos conhecidos.'
+}, {
+  dia: 0,
+  nome: 'Domingo',
+  ini: 12 * 60,
+  fim: 17 * 60,
+  titulo: 'Domingo em Família',
+  tags: ['Família', 'Pet-friendly', 'Ao ar livre'],
+  texto: 'Almoço com música instrumental e oficina de pintura para as crianças. Pets são bem-vindos.'
+}];
+const MESES = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+const ESCALA = {
+  de: 11 * 60,
+  ate: 24 * 60
+};
+const pctDia = min => (min - ESCALA.de) / (ESCALA.ate - ESCALA.de) * 100;
+function proximosEventos(agora) {
+  return EVENTOS.map(ev => {
+    let diff = (ev.dia - agora.dia + 7) % 7;
+    if (diff === 0 && agora.minutos >= ev.fim) diff = 7;
+    const data = new Date(agora.data);
+    data.setDate(data.getDate() + diff);
+    return {
+      ...ev,
+      diff,
+      data,
+      aoVivo: diff === 0 && agora.minutos >= ev.ini
+    };
+  }).sort((a, b) => a.diff - b.diff);
+}
+function Programacao({
+  agora
+}) {
+  const eventos = useMemo(() => proximosEventos(agora), [agora.dia, agora.minutos >= 0 ? Math.floor(agora.minutos / 30) : 0]);
+  return /*#__PURE__*/React.createElement("section", {
+    id: "programacao",
+    "aria-labelledby": "t-prog",
+    className: "papel relative overflow-hidden bg-creme py-24 sm:py-32"
+  }, /*#__PURE__*/React.createElement(Fio, {
+    variante: 0,
+    className: "top-0"
+  }), /*#__PURE__*/React.createElement(Pattern, {
+    className: "-inset-[12%] opacity-[.07]",
+    tamanho: 130,
+    giro: -7,
+    esfuma: "radial-gradient(ellipse 34% 36% at 8% 24%, #000 0%, rgba(0,0,0,.5) 40%, transparent 74%)"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto max-w-7xl px-5 sm:px-8"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-8 lg:grid-cols-12 lg:items-end"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-7"
+  }, /*#__PURE__*/React.createElement(Sobrelinha, null, "Programa\xE7\xE3o cultural"), /*#__PURE__*/React.createElement("h2", {
+    id: "t-prog",
+    className: "mt-6 font-display text-[42px] font-[330] leading-[1.02] text-tinta sm:text-[56px]"
+  }, "M\xFAsica no palco central, de sexta a domingo.")), /*#__PURE__*/React.createElement("div", {
+    className: "max-w-texto text-[16px] leading-[1.75] text-tinta-corpo lg:col-span-5"
+  }, /*#__PURE__*/React.createElement("p", null, "A entrada \xE9 livre, inclusive nas noites de m\xFAsica. As apresenta\xE7\xF5es acontecem no palco central, no meio do p\xE1tio."), /*#__PURE__*/React.createElement("a", {
+    href: linkInsta,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "mt-3 inline-flex items-center gap-2 font-semibold text-tinta underline decoration-salvia decoration-2 underline-offset-4 transition-colors hover:text-terracota"
+  }, /*#__PURE__*/React.createElement(Icone.insta, {
+    className: "h-4 w-4"
+  }), "@", CASA.instagram))), /*#__PURE__*/React.createElement("figure", {
+    className: "mt-12 grid items-end gap-5 lg:grid-cols-12 lg:gap-10"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "overflow-hidden rounded-[3px] border border-borda bg-areia p-[6px] lg:col-span-7"
+  }, /*#__PURE__*/React.createElement("img", {
+    src: FOTOS.noite.src,
+    alt: FOTOS.noite.alt,
+    loading: "lazy",
+    className: "aspect-[808/651] w-full rounded-[2px] object-cover"
+  })), /*#__PURE__*/React.createElement("figcaption", {
+    className: "max-w-sm font-display text-[22px] italic leading-snug text-tinta lg:col-span-5"
+  }, "Noite de m\xFAsica: o p\xE1tio cheio, visto do alto da escadaria.")), /*#__PURE__*/React.createElement("ol", {
+    className: "mt-14 grid gap-10 md:grid-cols-3 md:gap-14"
+  }, eventos.map(ev => {
+    const dataTxt = `${ev.data.getDate()} ${MESES[ev.data.getMonth()]}`;
+    const aviso = ev.aoVivo ? 'Acontecendo agora' : ev.diff === 0 ? 'Hoje' : ev.diff === 1 ? 'Amanhã' : null;
+    return /*#__PURE__*/React.createElement("li", {
+      key: ev.dia,
+      className: "flex flex-col py-2"
+    }, /*#__PURE__*/React.createElement("div", {
+      className: "flex items-baseline justify-between gap-4"
+    }, /*#__PURE__*/React.createElement("p", {
+      className: "font-display text-[48px] font-[380] italic leading-none fr-suave text-tinta"
+    }, ev.nome), /*#__PURE__*/React.createElement("p", {
+      className: "text-[12px] font-semibold uppercase tracking-rotulo text-tinta-suave tnum"
+    }, dataTxt)), /*#__PURE__*/React.createElement("div", {
+      className: "mt-4 flex h-7 items-center"
+    }, aviso && /*#__PURE__*/React.createElement("span", {
+      className: `inline-flex items-center gap-2 rounded-full px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.12em] ${ev.diff === 0 ? 'bg-terracota text-creme' : 'bg-areia text-terracota ring-1 ring-terracota/30'}`
+    }, ev.aoVivo && /*#__PURE__*/React.createElement("span", {
+      className: "h-1.5 w-1.5 rounded-full bg-lampada",
+      "aria-hidden": "true"
+    }), aviso)), /*#__PURE__*/React.createElement("div", {
+      className: "mt-5"
+    }, /*#__PURE__*/React.createElement("p", {
+      className: "text-[15px] font-semibold text-tinta tnum"
+    }, fmtHora(ev.ini), " \u2013 ", fmtHora(ev.fim)), /*#__PURE__*/React.createElement("div", {
+      className: "relative mt-3 h-[3px] rounded-full bg-linho",
+      "aria-hidden": "true"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "absolute inset-y-0 rounded-full bg-salvia",
+      style: {
+        left: `${pctDia(ev.ini)}%`,
+        width: `${pctDia(ev.fim) - pctDia(ev.ini)}%`
+      }
+    })), /*#__PURE__*/React.createElement("div", {
+      className: "relative mt-2 h-4 text-[10.5px] text-tinta-suave tnum",
+      "aria-hidden": "true"
+    }, /*#__PURE__*/React.createElement("span", {
+      className: "absolute left-0"
+    }, "11h"), /*#__PURE__*/React.createElement("span", {
+      className: "absolute -translate-x-1/2",
+      style: {
+        left: `${pctDia(18 * 60)}%`
+      }
+    }, "18h"), /*#__PURE__*/React.createElement("span", {
+      className: "absolute right-0"
+    }, "00h"))), /*#__PURE__*/React.createElement("h3", {
+      className: "mt-6 font-display text-[28px] font-semibold leading-tight text-tinta"
+    }, ev.titulo), /*#__PURE__*/React.createElement("p", {
+      className: "mt-2 text-[15px] leading-relaxed text-tinta-corpo"
+    }, ev.texto), /*#__PURE__*/React.createElement("ul", {
+      className: "mt-5 flex flex-wrap gap-1.5"
+    }, ev.tags.map(t => /*#__PURE__*/React.createElement("li", {
+      key: t,
+      className: "rounded-full bg-areia px-2.5 py-1 text-[11.5px] text-tinta-corpo ring-1 ring-linho"
+    }, t))), /*#__PURE__*/React.createElement("a", {
+      href: linkWhats(`Olá! Quero reservar uma mesa para ${ev.nome.toLowerCase()} (${dataTxt}), no ${ev.titulo}.`),
+      target: "_blank",
+      rel: "noopener noreferrer",
+      className: "group mt-auto inline-flex items-center gap-2 pt-8 text-[13.5px] font-semibold text-tinta transition-colors hover:text-terracota"
+    }, "Reservar mesa pelo WhatsApp", /*#__PURE__*/React.createElement(Icone.seta, {
+      className: "h-4 w-4 transition-transform group-hover:translate-x-1"
+    })));
+  })), /*#__PURE__*/React.createElement("p", {
+    className: "mt-6 text-[12.5px] text-tinta-suave"
+  }, "Programa\xE7\xE3o sujeita a altera\xE7\xF5es por causa do tempo. Em dia de chuva, a m\xFAsica vai para a \xE1rea coberta.")));
+}
+
+/* =====================================================================
+   SEÇÃO 5 — INFORMAÇÕES PRÁTICAS & MAPA
+   ===================================================================== */
+const LINHAS_HORARIO = [{
+  dias: [4],
+  nome: 'Quinta'
+}, {
+  dias: [5],
+  nome: 'Sexta'
+}, {
+  dias: [6],
+  nome: 'Sábado'
+}, {
+  dias: [0],
+  nome: 'Domingo'
+}, {
+  dias: [1, 2, 3],
+  nome: 'Segunda a quarta'
+}];
+const PRATICAS = [{
+  t: 'Pet-friendly',
+  d: 'Pets na guia são bem-vindos em todo o jardim.',
+  i: /*#__PURE__*/React.createElement("path", {
+    d: "M12 19.5c-3 0-5-1.4-5-3.4 0-2.3 2.4-4.4 5-4.4s5 2.1 5 4.4c0 2-2 3.4-5 3.4zM5.4 11.2a1.7 2.1 0 1 0 .1 0M9.4 6.6a1.7 2.2 0 1 0 .1 0M14.6 6.6a1.7 2.2 0 1 0 .1 0M18.6 11.2a1.7 2.1 0 1 0 .1 0"
+  })
+}, {
+  t: 'Estacionamento',
+  d: 'Vagas na Buarque de Macedo e nas ruas do entorno.',
+  i: /*#__PURE__*/React.createElement("path", {
+    d: "M5 20V4h7a5 5 0 0 1 0 10H5"
+  })
+}, {
+  t: 'Bicicletário',
+  d: 'Paraciclos na entrada, para quem vem pedalando.',
+  i: /*#__PURE__*/React.createElement("path", {
+    d: "M6 17.5a3.5 3.5 0 1 0 .1 0M18 17.5a3.5 3.5 0 1 0 .1 0M6 17.5l4-8h6l2 8M10 9.5L8 6H6M16 9.5l-4 8"
+  })
+}, {
+  t: 'Entrada franca',
+  d: 'Acesso livre ao jardim, também nas noites de música.',
+  i: /*#__PURE__*/React.createElement("path", {
+    d: "M4 20h16M6 20V9l6-5 6 5v11M10 20v-6h4v6"
+  })
+}];
+
+// Mapa real e interativo, com as distâncias de quem chega de carro
+const DISTANCIAS = [['Bento Gonçalves', '13 km · 15 min'], ['Carlos Barbosa', '12 km · 15 min'], ['Caxias do Sul', '45 km · 50 min'], ['Porto Alegre', '111 km · 1h45']];
+
+// Mapa real e interativo do Google, centrado no Jardim
+function Mapa() {
+  return /*#__PURE__*/React.createElement("figure", {
+    className: "overflow-hidden rounded-[3px] border border-borda bg-areia p-[6px]"
+  }, /*#__PURE__*/React.createElement("iframe", {
+    title: "Mapa com a localiza\xE7\xE3o do Jardim Gastron\xF4mico, na Rua Buarque de Macedo, em Garibaldi",
+    src: `https://maps.google.com/maps?q=${encodeURIComponent(CASA.mapsBusca)}&z=17&hl=pt-BR&output=embed`,
+    loading: "lazy",
+    referrerPolicy: "no-referrer-when-downgrade",
+    className: "block h-[340px] w-full rounded-[2px] border-0 sm:h-[470px]"
+  }));
+}
+function ComoChegar({
+  agora,
+  status
+}) {
+  return /*#__PURE__*/React.createElement("section", {
+    id: "como-chegar",
+    "aria-labelledby": "t-chegar",
+    className: "papel relative overflow-hidden bg-creme py-24 sm:py-32"
+  }, /*#__PURE__*/React.createElement(Fio, {
+    variante: 1,
+    className: "top-0"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "mx-auto grid max-w-7xl gap-14 px-5 sm:px-8 lg:grid-cols-12 lg:gap-14"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-5"
+  }, /*#__PURE__*/React.createElement(Sobrelinha, null, "Como chegar"), /*#__PURE__*/React.createElement("h2", {
+    id: "t-chegar",
+    className: "mt-6 font-display text-[40px] font-[330] leading-[1.04] text-tinta sm:text-[52px]"
+  }, "No Centro Hist\xF3rico de Garibaldi, a 13 km de Bento Gon\xE7alves."), /*#__PURE__*/React.createElement(SeloStatus, {
+    status: status,
+    className: "mt-8"
+  }), /*#__PURE__*/React.createElement("dl", {
+    className: "mt-6 border-t border-borda text-[15px]"
+  }, LINHAS_HORARIO.map(l => {
+    const h = HORARIOS.find(x => l.dias.includes(x.dia));
+    const hoje = l.dias.includes(agora.dia);
+    return /*#__PURE__*/React.createElement("div", {
+      key: l.nome,
+      className: `flex items-baseline justify-between gap-4 border-b border-borda py-3 ${hoje ? 'font-semibold text-tinta' : 'text-tinta-corpo'}`
+    }, /*#__PURE__*/React.createElement("dt", {
+      className: "flex items-center gap-2"
+    }, l.nome, hoje && /*#__PURE__*/React.createElement("span", {
+      className: "rounded-full bg-salvia/25 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-salvia-profundo"
+    }, "hoje")), /*#__PURE__*/React.createElement("dd", {
+      className: "tnum"
+    }, h ? `${fmtHora(h.abre)} – ${fmtHora(h.fecha)}` : /*#__PURE__*/React.createElement("span", {
+      className: "text-tinta-suave"
+    }, "Fechado")));
+  })), /*#__PURE__*/React.createElement("address", {
+    className: "mt-8 not-italic"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "font-display text-[23px] font-semibold leading-snug text-tinta"
+  }, CASA.rua), /*#__PURE__*/React.createElement("p", {
+    className: "mt-1 text-[15px] text-tinta-corpo"
+  }, CASA.bairro, " \xB7 ", CASA.cidade, " \xB7 CEP ", CASA.cep)), /*#__PURE__*/React.createElement("div", {
+    className: "mt-10 flex flex-wrap gap-3"
+  }, /*#__PURE__*/React.createElement("a", {
+    href: linkMaps,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "inline-flex h-12 items-center gap-2.5 rounded-full bg-folha px-6 text-[13.5px] font-semibold text-creme transition-colors hover:bg-folha-mata"
+  }, /*#__PURE__*/React.createElement(Icone.pino, {
+    className: "h-[18px] w-[18px]"
+  }), "Abrir no Google Maps"), /*#__PURE__*/React.createElement("a", {
+    href: linkWhats('Olá! Vim pelo site do Jardim Gastronômico e gostaria de uma informação.'),
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "inline-flex h-12 items-center gap-2.5 rounded-full bg-salvia px-6 text-[13.5px] font-semibold text-creme transition-colors hover:bg-salvia-claro"
+  }, /*#__PURE__*/React.createElement(Icone.whats, {
+    className: "h-[18px] w-[18px]"
+  }), "Chamar no WhatsApp"), /*#__PURE__*/React.createElement("a", {
+    href: linkInsta,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    className: "inline-flex h-12 items-center gap-2.5 rounded-full border border-tinta/25 px-6 text-[13.5px] font-semibold text-tinta transition-colors hover:border-tinta/50 hover:bg-creme"
+  }, /*#__PURE__*/React.createElement(Icone.insta, {
+    className: "h-[18px] w-[18px]"
+  }), "Siga no Instagram"))), /*#__PURE__*/React.createElement("div", {
+    className: "lg:col-span-7"
+  }, /*#__PURE__*/React.createElement(Mapa, null), /*#__PURE__*/React.createElement("ul", {
+    className: "mt-6 grid gap-x-12 text-[14.5px] sm:grid-cols-2"
+  }, DISTANCIAS.map(([cidade, d]) => /*#__PURE__*/React.createElement("li", {
+    key: cidade,
+    className: "flex items-baseline justify-between gap-4 py-1.5"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "text-tinta"
+  }, cidade), /*#__PURE__*/React.createElement("span", {
+    className: "tnum text-tinta-suave"
+  }, d)))), /*#__PURE__*/React.createElement("p", {
+    className: "mt-3 text-[12.5px] text-tinta-suave"
+  }, "Dist\xE2ncias aproximadas de carro. O acesso \xE0 cidade \xE9 pela BR-470."), /*#__PURE__*/React.createElement("ul", {
+    className: "mt-10 grid gap-x-10 gap-y-6 sm:grid-cols-2"
+  }, PRATICAS.map(p => /*#__PURE__*/React.createElement("li", {
+    key: p.t,
+    className: "flex gap-4"
+  }, /*#__PURE__*/React.createElement("span", {
+    className: "grid h-10 w-10 shrink-0 place-items-center rounded-full bg-creme text-salvia-profundo ring-1 ring-borda"
+  }, /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 24 24",
+    className: "h-5 w-5",
+    fill: "none",
+    stroke: "currentColor",
+    strokeWidth: "1.4",
+    strokeLinecap: "round",
+    strokeLinejoin: "round",
+    "aria-hidden": "true"
+  }, p.i)), /*#__PURE__*/React.createElement("div", null, /*#__PURE__*/React.createElement("p", {
+    className: "font-display text-[20px] font-semibold leading-tight text-tinta"
+  }, p.t), /*#__PURE__*/React.createElement("p", {
+    className: "mt-0.5 text-[14px] leading-relaxed text-tinta-corpo"
+  }, p.d))))))));
+}
+
+/* =====================================================================
+   RODAPÉ — vinho do brandbook, selo em branco
+   ===================================================================== */
+function Rodape() {
+  const ano = new Date().getFullYear();
+  return /*#__PURE__*/React.createElement("footer", {
+    className: "on-dark relative isolate overflow-hidden bg-vinho text-[#EBD3C3]"
+  }, /*#__PURE__*/React.createElement(Divisa, {
+    cor: "#FFF0E2",
+    variante: 2,
+    className: "top-0 z-10"
+  }), /*#__PURE__*/React.createElement(Pattern, {
+    className: "-inset-[12%] opacity-[.08]",
+    cor: "#FFF0E2",
+    tamanho: 150,
+    giro: 10,
+    esfuma: "radial-gradient(ellipse 42% 60% at 94% 74%, #000 0%, rgba(0,0,0,.45) 42%, transparent 76%)"
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "relative mx-auto max-w-7xl px-5 pb-16 pt-32 sm:px-8 sm:pt-40"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "grid gap-12 md:grid-cols-12 md:items-center"
+  }, /*#__PURE__*/React.createElement("div", {
+    className: "md:col-span-5"
+  }, /*#__PURE__*/React.createElement(Logo, {
+    branco: true,
+    className: "h-auto w-[190px]"
+  })), /*#__PURE__*/React.createElement("nav", {
+    "aria-label": "Rodap\xE9",
+    className: "md:col-span-3"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-[11px] font-semibold uppercase tracking-rotulo text-lampada"
+  }, "Navegue"), /*#__PURE__*/React.createElement("ul", {
+    className: "mt-4 space-y-2"
+  }, NAV.map(n => /*#__PURE__*/React.createElement("li", {
+    key: n.id
+  }, /*#__PURE__*/React.createElement("a", {
+    href: `#${n.id}`,
+    onClick: irPara(n.id),
+    className: "font-display text-[19px] text-creme transition-colors hover:text-lampada"
+  }, n.rotulo))))), /*#__PURE__*/React.createElement("div", {
+    className: "md:col-span-4"
+  }, /*#__PURE__*/React.createElement("p", {
+    className: "text-[11px] font-semibold uppercase tracking-rotulo text-lampada"
+  }, "Visite"), /*#__PURE__*/React.createElement("p", {
+    className: "mt-4 text-[15px] leading-relaxed"
+  }, CASA.rua, /*#__PURE__*/React.createElement("br", null), CASA.bairro, " \xB7 ", CASA.cidade), /*#__PURE__*/React.createElement("div", {
+    className: "mt-5 flex gap-2"
+  }, [[linkInsta, 'Instagram', Icone.insta], [linkWhats('Olá! Vim pelo site do Jardim Gastronômico.'), 'WhatsApp', Icone.whats], [linkMaps, 'Google Maps', Icone.pino]].map(([href, rot, Ic]) => /*#__PURE__*/React.createElement("a", {
+    key: rot,
+    href: href,
+    target: "_blank",
+    rel: "noopener noreferrer",
+    "aria-label": rot,
+    className: "grid h-10 w-10 place-items-center rounded-full border border-creme/25 text-creme transition-colors hover:border-lampada hover:text-lampada"
+  }, /*#__PURE__*/React.createElement(Ic, {
+    className: "h-[18px] w-[18px]"
+  })))))), /*#__PURE__*/React.createElement("div", {
+    className: "mt-14 flex flex-col gap-3 border-t border-creme/15 pt-6 text-[12px] leading-relaxed text-[#D9BFB0] sm:flex-row sm:justify-between"
+  }, /*#__PURE__*/React.createElement("p", null, "\xA9 ", ano, " Jardim Gastron\xF4mico Garibaldi \xB7 Serra Ga\xFAcha"), /*#__PURE__*/React.createElement("p", null, "Aprecie com modera\xE7\xE3o. Venda de bebidas alco\xF3licas proibida para menores de 18 anos."))));
+}
+
+/* =====================================================================
+   APP
+   ===================================================================== */
+function App() {
+  const rolou = useRolou();
+  const ativa = useSecaoAtiva();
+  const [gaveta, setGaveta] = useState(false);
+  const agora = useAgora();
+  const status = statusCasa(agora);
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("a", {
+    href: "#jardim",
+    onClick: irPara('jardim'),
+    className: "sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[70] focus:rounded-full focus:bg-creme focus:px-4 focus:py-2 focus:text-tinta"
+  }, "Pular para o conte\xFAdo"), /*#__PURE__*/React.createElement(Cabecalho, {
+    solido: rolou,
+    ativa: ativa,
+    aoAbrir: () => setGaveta(true),
+    gavetaAberta: gaveta
+  }), /*#__PURE__*/React.createElement(Gaveta, {
+    aberta: gaveta,
+    aoFechar: () => setGaveta(false),
+    status: status
+  }), /*#__PURE__*/React.createElement("main", null, /*#__PURE__*/React.createElement(Hero, {
+    status: status
+  }), /*#__PURE__*/React.createElement(OJardim, null), /*#__PURE__*/React.createElement(Entardecer, null), /*#__PURE__*/React.createElement(Gastronomia, null), /*#__PURE__*/React.createElement(Programacao, {
+    agora: agora
+  }), /*#__PURE__*/React.createElement(ComoChegar, {
+    agora: agora,
+    status: status
+  })), /*#__PURE__*/React.createElement(Rodape, null));
+}
+
+// flushSync: o hero já sai pronto no primeiro quadro, sem tela de carregamento.
+const raiz = ReactDOM.createRoot(document.getElementById('root'));
+ReactDOM.flushSync(() => raiz.render(/*#__PURE__*/React.createElement(App, null)));
+</script>
+</body>
+</html>
